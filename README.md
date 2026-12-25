@@ -165,4 +165,4 @@ evidence/      screenshots grouped by ipsec, nat, routing, dhcp, acl, pings/<sou
 packet-tracer/ revision-7-final.pkt + revisions/
 ```
 
-Password hashes, the IKE pre-shared key and the SNMP community are `<removed>` in the configs. The screenshots and the deck are kept as presented.
+Password hashes, the IKE pre-shared key and the SNMP community are `<removed>` in the configs and covered in the screenshots and the deck, along with one device serial number. Everything else is as presented.
